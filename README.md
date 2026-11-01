@@ -155,7 +155,7 @@ Have fun ..!
 My accounts:
 
 Ethical Hacking Course:
-→ https://www.udemy.com/course/ethical-hacking-complete-course-zero-to-expert/?couponCode=SEPTEMBER
+→ https://www.udemy.com/course/ethical-hacking-complete-course-zero-to-expert/?couponCode=NOVEMBER2026
  
 → YouTube Channel: https://www.youtube.com/@HackingPassion 
  
